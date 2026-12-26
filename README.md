@@ -1,17 +1,23 @@
+```python
 import numpy as np
 
-a = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+A = np.array([[2, 4, 6], [5, 3, 2]])
 
-print("Two Dimensional Array:") 
-print(a)
+print("Number of dimensions:", A.ndim)
+print("Size of array:", A.size)
+print("Shape of array:", A.shape)
 
-print("Element at Row 1, Column 2:", a[1, 2])
-
-print("First Row:", a[0])
-
-print("Second Column:", a[:, 1])
-
-print("Array Shape:", a.shape)
+B = np.array([[1, 2, 3], [4, 5, 6]])
 
 print("Addition:")
-print(a + 10)
+print(A + B)
+
+print("Subtraction:")
+print(A - B)
+
+print("Element-wise multiplication:")
+print(A * B)
+
+print("Transpose:")
+print(A.T)
+
